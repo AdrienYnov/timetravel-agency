@@ -47,11 +47,6 @@ export default function Footer() {
         <div className="footer-bottom">
           <p>© {currentYear} TimeTravel Agency — Projet pédagogique M1/M2 Digital & IA<br/>
           <span style={{ fontSize: '0.75rem', opacity: 0.7 }}>Par Adrien Blanc, Tony Giardina, Thomas Martinez & William Minchella</span></p>
-          <div className="footer-socials">
-            <a href="#" aria-label="Instagram">📸</a>
-            <a href="#" aria-label="Twitter">🐦</a>
-            <a href="#" aria-label="LinkedIn">💼</a>
-          </div>
         </div>
       </div>
     </footer>
