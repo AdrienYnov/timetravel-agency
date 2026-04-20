@@ -76,26 +76,19 @@ npm install
 npm run dev
 ```
 
-## 🔑 Configuration du Chatbot (optionnel)
+## 🔗 Liens du Projet (Livrables Moodle)
 
-Le chatbot fonctionne en mode local par défaut. Pour utiliser l'API Mistral AI :
+- **Application en ligne (Vercel)** : [https://timetravel-agency-tawny.vercel.app](https://timetravel-agency-tawny.vercel.app)
+- **Code Source (GitHub)** : [https://github.com/AdrienYnov/timetravel-agency](https://github.com/AdrienYnov/timetravel-agency)
 
-1. Créez un compte sur [console.mistral.ai](https://console.mistral.ai)
-2. Générez une clé API
-3. La clé peut être configurée dans le code source du composant Chatbot
+## 🔑 Configuration du Chatbot
+
+L'agent virtuel de l'application est **intégralement configuré et actif** avec l'API officielle de **Mistral AI** (`mistral-small-latest`). 
+La clé API privée du groupe est intégrée dans le composant React pour que l'enseignant puisse tester les réponses en Intelligence Artificielle générative lors de son évaluation. Un fallback local reste disponible en cas de panne réseau.
 
 ## 📦 Déploiement
 
-```bash
-# Build de production
-npm run build
-
-# Le dossier dist/ peut être déployé sur :
-# - Vercel
-# - Netlify
-# - GitHub Pages
-# - Cloudflare Pages
-```
+Le site utilise le système `Vercel` qui est synchronisé avec ce dépôt GitHub. Chaque nouveau commit mettra à jour automatiquement le lien public !
 
 ## 👥 Équipe
 
